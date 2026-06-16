@@ -1,0 +1,13 @@
+[project]
+name = "aipack"
+version = "3.12.0"
+description = "Lossless project/ZIP/file to TXT parts and restore"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+aipack = "aipack:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
